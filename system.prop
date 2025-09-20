@@ -1,0 +1,14 @@
+ro.telephony.default_network=30,30
+persist.vendor.radio.enable_carrier_aggregation=1
+persist.vendor.radio.ca_config_enable=1
+net.tcp.buffersize.lte=4096,221184,3461120,4096,221184,3461120
+ro.ril.enable.sdr=1
+persist.vendor.radio.rat_on=combine
+persist.vendor.radio.ca_config_enable=1
+persist.vendor.radio.enable_bands=all
+persist.vendor.radio.enable_2x2_mimo=1
+debug.sf.hw=1
+debug.egl.hw=1
+debug.composition.type=c2d
+hw3d.force=1
+ro.product.gpu.driver=1
